@@ -1,0 +1,1 @@
+![Fasticons logo](https://raw.githubusercontent.com/stenito/fasticons/master/doc%20assets/fasticonslogo.svg)
